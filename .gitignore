@@ -1,0 +1,38 @@
+# 排除敏感配置
+.env
+
+# 排除虚拟环境
+.venv/
+venv/
+
+# 排除编译缓存
+__pycache__/
+*.pyc
+temp_audio.wav
+
+# 排除 PyCharm 配置文件
+.idea/
+
+# 排除你的运行记录
+records/
+
+# 排除 YOLO 权重文件
+*.pt
+
+#排除训练模型过程中出现的本地路径cache
+*.cache
+
+# 排除临时文件目录
+temp/
+
+# 排除模型文件
+models/
+
+# 忽略可执行文件
+ffmpeg.exe
+ffplay.exe
+ffprobe.exe
+yolov8s.pt
+# 本地 IDE 配置与扩展安装备份
+.vscode/
+*.phone_alert.bak
